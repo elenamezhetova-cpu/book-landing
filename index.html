@@ -40,6 +40,23 @@
   .container{max-width:1120px;margin:0 auto;padding:0 24px}
   section{padding:84px 0}
 
+  /* REVIEWS */
+  .reviews{background:#f6faf4}
+  .review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:38px}
+  .review-card{background:#fff;border-radius:16px;padding:26px 24px;box-shadow:0 6px 24px rgba(40,90,40,.08);display:flex;flex-direction:column;gap:14px}
+  .review-stars{color:#e8a91c;font-size:15px;letter-spacing:2px}
+  .review-text{font-size:15px;line-height:1.6;color:#3c4a3c;flex:1}
+  .review-author{display:flex;align-items:center;gap:12px}
+  .review-avatar{width:42px;height:42px;border-radius:50%;background:#dcefd8;color:#2e7d32;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px}
+  .review-name{font-weight:600;font-size:14px;color:#233b23}
+  .review-src{font-size:12px;color:#8aa08a}
+  .review-quote{margin-top:34px;background:#2e7d32;color:#fff;border-radius:20px;padding:38px 34px;text-align:center}
+  .review-quote p{font-size:20px;line-height:1.55;font-style:italic;max-width:720px;margin:0 auto 14px}
+  .review-quote span{opacity:.85;font-size:14px}
+  .review-cta{margin-top:30px;text-align:center}
+  .btn-outline{display:inline-block;padding:13px 30px;border:2px solid #2e7d32;color:#2e7d32;border-radius:999px;font-weight:600;text-decoration:none;transition:.2s}
+  .btn-outline:hover{background:#2e7d32;color:#fff}
+
   /* ===== HERO ===== */
   .hero{
     background:
@@ -299,6 +316,52 @@
   </div>
 </section>
 
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <h2>Что говорят читатели 💚</h2>
+    <p class="sub">Живые отзывы тех, кто уже начал свой путь с одного пучка зелени.</p>
+
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Наконец-то книга о питании без давления и чувства вины. Читаю — и правда начинаю с малого: петрушка в омлет, укроп к ужину. Через две недели заметила, что стало больше энергии.»</p>
+        <div class="review-author">
+          <div class="review-avatar">А</div>
+          <div><div class="review-name">Анна</div><div class="review-src">отзыв появится здесь</div></div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Самое ценное — как объяснена связь еды и самочувствия. И рецепты простые, не надо ничего экзотического. Дети сами стали просить "зелёное"! Это ли не результат.»</p>
+        <div class="review-author">
+          <div class="review-avatar">М</div>
+          <div><div class="review-name">Мария</div><div class="review-src">мама двоих детей</div></div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Брала скептически — ну что можно нового узнать про зелень? А оказалось — почти всё. Как выбирать, как хранить, чтобы не вяла за день, как вписать в рацион без надрыва. Практично до невозможности.»</p>
+        <div class="review-author">
+          <div class="review-avatar">О</div>
+          <div><div class="review-name">Ольга</div><div class="review-src">читательница</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-quote">
+      <p>«Это не очередные правила "надо". Это разрешение позволить полезному войти в жизнь легко — и маленькие шаги, которые реально работают».</p>
+      <span>— главное, что отмечают читатели</span>
+    </div>
+
+    <div class="review-cta">
+      <a class="btn-outline" href="https://ridero.ru/books/zelen_zhizni/" target="_blank" rel="noopener">Прочитать все отзывы на Ridero →</a>
+    </div>
+  </div>
+</section>
+
 <!-- BUY -->
 <section class="buy" id="buy">
   <div class="container">
@@ -306,7 +369,7 @@
     <p class="sub">Электронная версия — читайте сразу после покупки: на телефоне, планшете или компьютере. Выберите удобную площадку.</p>
     <div class="platforms">
       <a class="platform" href="#" target="_blank" rel="noopener">Литрес<small>электронная книга</small></a>
-      <a class="platform" href="#" target="_blank" rel="noopener">Ridero<small>электронная книга</small></a>
+      <a class="platform" href="https://ridero.ru/books/zelen_zhizni/" target="_blank" rel="noopener">Ridero<small>электронная книга</small></a>
       <a class="platform" href="#" target="_blank" rel="noopener">Amazon Kindle<small>global edition</small></a>
       <a class="platform" href="#" target="_blank" rel="noopener">Ozon<small>электронная книга</small></a>
     </div>
